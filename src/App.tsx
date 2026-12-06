@@ -5,6 +5,7 @@ const phone = '948570094'
 const whatsapp = '34679135667'
 const instagram = 'https://www.instagram.com/nsestilistas/'
 const mapLink = 'https://www.google.com/maps/search/?api=1&query=Avenida+de+P%C3%ADo+XII+16+31008+Pamplona+Navarra'
+const imageUrl = (name: string) => `${import.meta.env.BASE_URL}images/${name}`
 
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
   return <span aria-hidden="true">{diagonal ? '↗' : '→'}</span>
@@ -83,7 +84,7 @@ function App() {
             </div>
           </div>
           <div className="hero-image reveal">
-            <img src="/images/portrait.jpg" alt="Retrato de belleza con cabello trabajado" />
+            <img src={imageUrl('portrait.jpg')} alt="Retrato de belleza con cabello trabajado" />
             <span className="image-caption">Beauty, in your own way</span>
           </div>
           <a className="scroll-note" href="#salon" aria-label="Ir a la siguiente sección">
@@ -117,7 +118,7 @@ function App() {
             </div>
           </div>
           <figure className="philosophy-image reveal">
-            <img src="/images/salon.jpg" alt="Interior y ambiente profesional de una peluquería" />
+            <img src={imageUrl('salon.jpg')} alt="Interior y ambiente profesional de una peluquería" />
             <figcaption>Un espacio pensado para cuidarte</figcaption>
           </figure>
         </section>
@@ -144,11 +145,11 @@ function App() {
                 <li><span>Keratina</span><i /></li>
               </ul>
             </div>
-            <img className="service-image reveal" src="/images/color.jpg" alt="Cabello rubio trabajado con coloración profesional" />
+            <img className="service-image reveal" src={imageUrl('color.jpg')} alt="Cabello rubio trabajado con coloración profesional" />
           </article>
 
           <article className="service-feature service-care">
-            <img className="service-image reveal" src="/images/beauty.jpg" alt="Tratamiento profesional de belleza" />
+            <img className="service-image reveal" src={imageUrl('beauty.jpg')} alt="Tratamiento profesional de belleza" />
             <div className="service-number reveal">02</div>
             <div className="service-content reveal">
               <p className="eyebrow">Cuidado consciente</p>
@@ -173,13 +174,13 @@ function App() {
                 <li><span>Depilación láser</span><i /></li>
               </ul>
             </div>
-            <img className="service-image reveal" src="/images/portrait.jpg" alt="Retrato de maquillaje profesional" />
+            <img className="service-image reveal" src={imageUrl('portrait.jpg')} alt="Retrato de maquillaje profesional" />
           </article>
         </section>
 
         <section className="consultation">
           <div className="consultation-image reveal">
-            <img src="/images/stylist.jpg" alt="Estilista trabajando sobre el cabello de una clienta" />
+            <img src={imageUrl('stylist.jpg')} alt="Estilista trabajando sobre el cabello de una clienta" />
           </div>
           <div className="consultation-copy reveal">
             <p className="eyebrow">Asesoramiento personalizado</p>
@@ -216,16 +217,16 @@ function App() {
           </header>
           <div className="gallery-grid">
             <figure className="gallery-a reveal">
-              <img src="/images/hair.jpg" alt="Cabello trabajado y peinado" />
+              <img src={imageUrl('hair.jpg')} alt="Cabello trabajado y peinado" />
             </figure>
             <figure className="gallery-b reveal">
-              <img src="/images/detail.jpg" alt="Detalle profesional de belleza" />
+              <img src={imageUrl('detail.jpg')} alt="Detalle profesional de belleza" />
             </figure>
             <figure className="gallery-c reveal">
-              <img src="/images/portrait.jpg" alt="Retrato de belleza" />
+              <img src={imageUrl('portrait.jpg')} alt="Retrato de belleza" />
             </figure>
             <figure className="gallery-d reveal">
-              <img src="/images/salon.jpg" alt="Espacio del salón" />
+              <img src={imageUrl('salon.jpg')} alt="Espacio del salón" />
             </figure>
           </div>
         </section>
